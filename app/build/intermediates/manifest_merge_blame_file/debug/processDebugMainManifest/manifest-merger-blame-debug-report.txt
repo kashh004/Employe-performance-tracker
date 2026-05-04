@@ -1,0 +1,159 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.sixthsense.ept"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="26"
+9        android:targetSdkVersion="35" />
+10
+11    <uses-permission
+11-->/Users/akashngowda/Downloads/EPT/app/src/main/AndroidManifest.xml:4:5-5:38
+12        android:name="android.permission.READ_EXTERNAL_STORAGE"
+12-->/Users/akashngowda/Downloads/EPT/app/src/main/AndroidManifest.xml:4:22-77
+13        android:maxSdkVersion="32" />
+13-->/Users/akashngowda/Downloads/EPT/app/src/main/AndroidManifest.xml:5:9-35
+14    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+14-->/Users/akashngowda/Downloads/EPT/app/src/main/AndroidManifest.xml:6:5-76
+14-->/Users/akashngowda/Downloads/EPT/app/src/main/AndroidManifest.xml:6:22-73
+15    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+15-->/Users/akashngowda/Downloads/EPT/app/src/main/AndroidManifest.xml:7:5-77
+15-->/Users/akashngowda/Downloads/EPT/app/src/main/AndroidManifest.xml:7:22-74
+16
+17    <permission
+17-->[androidx.core:core:1.13.1] /Users/akashngowda/.gradle/caches/9.0.0/transforms/e964e3177e898b81c525e7745221438b/transformed/core-1.13.1/AndroidManifest.xml:22:5-24:47
+18        android:name="com.sixthsense.ept.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+18-->[androidx.core:core:1.13.1] /Users/akashngowda/.gradle/caches/9.0.0/transforms/e964e3177e898b81c525e7745221438b/transformed/core-1.13.1/AndroidManifest.xml:23:9-81
+19        android:protectionLevel="signature" />
+19-->[androidx.core:core:1.13.1] /Users/akashngowda/.gradle/caches/9.0.0/transforms/e964e3177e898b81c525e7745221438b/transformed/core-1.13.1/AndroidManifest.xml:24:9-44
+20
+21    <uses-permission android:name="com.sixthsense.ept.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+21-->[androidx.core:core:1.13.1] /Users/akashngowda/.gradle/caches/9.0.0/transforms/e964e3177e898b81c525e7745221438b/transformed/core-1.13.1/AndroidManifest.xml:26:5-97
+21-->[androidx.core:core:1.13.1] /Users/akashngowda/.gradle/caches/9.0.0/transforms/e964e3177e898b81c525e7745221438b/transformed/core-1.13.1/AndroidManifest.xml:26:22-94
+22
+23    <application
+23-->/Users/akashngowda/Downloads/EPT/app/src/main/AndroidManifest.xml:9:5-26:19
+24        android:name="com.sixthsense.ept.EPTApplication"
+24-->/Users/akashngowda/Downloads/EPT/app/src/main/AndroidManifest.xml:10:9-39
+25        android:allowBackup="true"
+25-->/Users/akashngowda/Downloads/EPT/app/src/main/AndroidManifest.xml:11:9-35
+26        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+26-->[androidx.core:core:1.13.1] /Users/akashngowda/.gradle/caches/9.0.0/transforms/e964e3177e898b81c525e7745221438b/transformed/core-1.13.1/AndroidManifest.xml:28:18-86
+27        android:debuggable="true"
+28        android:extractNativeLibs="false"
+29        android:icon="@mipmap/ic_launcher"
+29-->/Users/akashngowda/Downloads/EPT/app/src/main/AndroidManifest.xml:12:9-43
+30        android:label="@string/app_name"
+30-->/Users/akashngowda/Downloads/EPT/app/src/main/AndroidManifest.xml:13:9-41
+31        android:roundIcon="@mipmap/ic_launcher_round"
+31-->/Users/akashngowda/Downloads/EPT/app/src/main/AndroidManifest.xml:14:9-54
+32        android:supportsRtl="true"
+32-->/Users/akashngowda/Downloads/EPT/app/src/main/AndroidManifest.xml:15:9-35
+33        android:testOnly="true"
+34        android:theme="@style/Theme.EPT" >
+34-->/Users/akashngowda/Downloads/EPT/app/src/main/AndroidManifest.xml:16:9-41
+35        <activity
+35-->/Users/akashngowda/Downloads/EPT/app/src/main/AndroidManifest.xml:17:9-25:20
+36            android:name="com.sixthsense.ept.MainActivity"
+36-->/Users/akashngowda/Downloads/EPT/app/src/main/AndroidManifest.xml:18:13-41
+37            android:exported="true"
+37-->/Users/akashngowda/Downloads/EPT/app/src/main/AndroidManifest.xml:19:13-36
+38            android:windowSoftInputMode="adjustResize" >
+38-->/Users/akashngowda/Downloads/EPT/app/src/main/AndroidManifest.xml:20:13-55
+39            <intent-filter>
+39-->/Users/akashngowda/Downloads/EPT/app/src/main/AndroidManifest.xml:21:13-24:29
+40                <action android:name="android.intent.action.MAIN" />
+40-->/Users/akashngowda/Downloads/EPT/app/src/main/AndroidManifest.xml:22:17-69
+40-->/Users/akashngowda/Downloads/EPT/app/src/main/AndroidManifest.xml:22:25-66
+41
+42                <category android:name="android.intent.category.LAUNCHER" />
+42-->/Users/akashngowda/Downloads/EPT/app/src/main/AndroidManifest.xml:23:17-77
+42-->/Users/akashngowda/Downloads/EPT/app/src/main/AndroidManifest.xml:23:27-74
+43            </intent-filter>
+44        </activity>
+45
+46        <provider
+46-->[androidx.emoji2:emoji2:1.3.0] /Users/akashngowda/.gradle/caches/9.0.0/transforms/35048abdc8787c142f000edc332f98d7/transformed/emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
+47            android:name="androidx.startup.InitializationProvider"
+47-->[androidx.emoji2:emoji2:1.3.0] /Users/akashngowda/.gradle/caches/9.0.0/transforms/35048abdc8787c142f000edc332f98d7/transformed/emoji2-1.3.0/AndroidManifest.xml:25:13-67
+48            android:authorities="com.sixthsense.ept.androidx-startup"
+48-->[androidx.emoji2:emoji2:1.3.0] /Users/akashngowda/.gradle/caches/9.0.0/transforms/35048abdc8787c142f000edc332f98d7/transformed/emoji2-1.3.0/AndroidManifest.xml:26:13-68
+49            android:exported="false" >
+49-->[androidx.emoji2:emoji2:1.3.0] /Users/akashngowda/.gradle/caches/9.0.0/transforms/35048abdc8787c142f000edc332f98d7/transformed/emoji2-1.3.0/AndroidManifest.xml:27:13-37
+50            <meta-data
+50-->[androidx.emoji2:emoji2:1.3.0] /Users/akashngowda/.gradle/caches/9.0.0/transforms/35048abdc8787c142f000edc332f98d7/transformed/emoji2-1.3.0/AndroidManifest.xml:29:13-31:52
+51                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+51-->[androidx.emoji2:emoji2:1.3.0] /Users/akashngowda/.gradle/caches/9.0.0/transforms/35048abdc8787c142f000edc332f98d7/transformed/emoji2-1.3.0/AndroidManifest.xml:30:17-75
+52                android:value="androidx.startup" />
+52-->[androidx.emoji2:emoji2:1.3.0] /Users/akashngowda/.gradle/caches/9.0.0/transforms/35048abdc8787c142f000edc332f98d7/transformed/emoji2-1.3.0/AndroidManifest.xml:31:17-49
+53            <meta-data
+53-->[androidx.lifecycle:lifecycle-process:2.8.6] /Users/akashngowda/.gradle/caches/9.0.0/transforms/04dd758cb37da0962ab0cd647e9711b9/transformed/lifecycle-process-2.8.6/AndroidManifest.xml:29:13-31:52
+54                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+54-->[androidx.lifecycle:lifecycle-process:2.8.6] /Users/akashngowda/.gradle/caches/9.0.0/transforms/04dd758cb37da0962ab0cd647e9711b9/transformed/lifecycle-process-2.8.6/AndroidManifest.xml:30:17-78
+55                android:value="androidx.startup" />
+55-->[androidx.lifecycle:lifecycle-process:2.8.6] /Users/akashngowda/.gradle/caches/9.0.0/transforms/04dd758cb37da0962ab0cd647e9711b9/transformed/lifecycle-process-2.8.6/AndroidManifest.xml:31:17-49
+56            <meta-data
+56-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/akashngowda/.gradle/caches/9.0.0/transforms/88ef39771fc783288f8a34ba125b4abc/transformed/profileinstaller-1.3.1/AndroidManifest.xml:29:13-31:52
+57                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+57-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/akashngowda/.gradle/caches/9.0.0/transforms/88ef39771fc783288f8a34ba125b4abc/transformed/profileinstaller-1.3.1/AndroidManifest.xml:30:17-85
+58                android:value="androidx.startup" />
+58-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/akashngowda/.gradle/caches/9.0.0/transforms/88ef39771fc783288f8a34ba125b4abc/transformed/profileinstaller-1.3.1/AndroidManifest.xml:31:17-49
+59        </provider>
+60
+61        <activity
+61-->[androidx.compose.ui:ui-tooling-android:1.7.3] /Users/akashngowda/.gradle/caches/9.0.0/transforms/9c994833944288ef0161e321e8db4df0/transformed/ui-tooling-release/AndroidManifest.xml:23:9-25:39
+62            android:name="androidx.compose.ui.tooling.PreviewActivity"
+62-->[androidx.compose.ui:ui-tooling-android:1.7.3] /Users/akashngowda/.gradle/caches/9.0.0/transforms/9c994833944288ef0161e321e8db4df0/transformed/ui-tooling-release/AndroidManifest.xml:24:13-71
+63            android:exported="true" />
+63-->[androidx.compose.ui:ui-tooling-android:1.7.3] /Users/akashngowda/.gradle/caches/9.0.0/transforms/9c994833944288ef0161e321e8db4df0/transformed/ui-tooling-release/AndroidManifest.xml:25:13-36
+64
+65        <service
+65-->[androidx.room:room-runtime:2.6.1] /Users/akashngowda/.gradle/caches/9.0.0/transforms/9a066e5ec39b3eda77adab3c79cd18fa/transformed/room-runtime-2.6.1/AndroidManifest.xml:24:9-28:63
+66            android:name="androidx.room.MultiInstanceInvalidationService"
+66-->[androidx.room:room-runtime:2.6.1] /Users/akashngowda/.gradle/caches/9.0.0/transforms/9a066e5ec39b3eda77adab3c79cd18fa/transformed/room-runtime-2.6.1/AndroidManifest.xml:25:13-74
+67            android:directBootAware="true"
+67-->[androidx.room:room-runtime:2.6.1] /Users/akashngowda/.gradle/caches/9.0.0/transforms/9a066e5ec39b3eda77adab3c79cd18fa/transformed/room-runtime-2.6.1/AndroidManifest.xml:26:13-43
+68            android:exported="false" />
+68-->[androidx.room:room-runtime:2.6.1] /Users/akashngowda/.gradle/caches/9.0.0/transforms/9a066e5ec39b3eda77adab3c79cd18fa/transformed/room-runtime-2.6.1/AndroidManifest.xml:27:13-37
+69
+70        <receiver
+70-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/akashngowda/.gradle/caches/9.0.0/transforms/88ef39771fc783288f8a34ba125b4abc/transformed/profileinstaller-1.3.1/AndroidManifest.xml:34:9-52:20
+71            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+71-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/akashngowda/.gradle/caches/9.0.0/transforms/88ef39771fc783288f8a34ba125b4abc/transformed/profileinstaller-1.3.1/AndroidManifest.xml:35:13-76
+72            android:directBootAware="false"
+72-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/akashngowda/.gradle/caches/9.0.0/transforms/88ef39771fc783288f8a34ba125b4abc/transformed/profileinstaller-1.3.1/AndroidManifest.xml:36:13-44
+73            android:enabled="true"
+73-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/akashngowda/.gradle/caches/9.0.0/transforms/88ef39771fc783288f8a34ba125b4abc/transformed/profileinstaller-1.3.1/AndroidManifest.xml:37:13-35
+74            android:exported="true"
+74-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/akashngowda/.gradle/caches/9.0.0/transforms/88ef39771fc783288f8a34ba125b4abc/transformed/profileinstaller-1.3.1/AndroidManifest.xml:38:13-36
+75            android:permission="android.permission.DUMP" >
+75-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/akashngowda/.gradle/caches/9.0.0/transforms/88ef39771fc783288f8a34ba125b4abc/transformed/profileinstaller-1.3.1/AndroidManifest.xml:39:13-57
+76            <intent-filter>
+76-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/akashngowda/.gradle/caches/9.0.0/transforms/88ef39771fc783288f8a34ba125b4abc/transformed/profileinstaller-1.3.1/AndroidManifest.xml:40:13-42:29
+77                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+77-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/akashngowda/.gradle/caches/9.0.0/transforms/88ef39771fc783288f8a34ba125b4abc/transformed/profileinstaller-1.3.1/AndroidManifest.xml:41:17-91
+77-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/akashngowda/.gradle/caches/9.0.0/transforms/88ef39771fc783288f8a34ba125b4abc/transformed/profileinstaller-1.3.1/AndroidManifest.xml:41:25-88
+78            </intent-filter>
+79            <intent-filter>
+79-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/akashngowda/.gradle/caches/9.0.0/transforms/88ef39771fc783288f8a34ba125b4abc/transformed/profileinstaller-1.3.1/AndroidManifest.xml:43:13-45:29
+80                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+80-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/akashngowda/.gradle/caches/9.0.0/transforms/88ef39771fc783288f8a34ba125b4abc/transformed/profileinstaller-1.3.1/AndroidManifest.xml:44:17-85
+80-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/akashngowda/.gradle/caches/9.0.0/transforms/88ef39771fc783288f8a34ba125b4abc/transformed/profileinstaller-1.3.1/AndroidManifest.xml:44:25-82
+81            </intent-filter>
+82            <intent-filter>
+82-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/akashngowda/.gradle/caches/9.0.0/transforms/88ef39771fc783288f8a34ba125b4abc/transformed/profileinstaller-1.3.1/AndroidManifest.xml:46:13-48:29
+83                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+83-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/akashngowda/.gradle/caches/9.0.0/transforms/88ef39771fc783288f8a34ba125b4abc/transformed/profileinstaller-1.3.1/AndroidManifest.xml:47:17-88
+83-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/akashngowda/.gradle/caches/9.0.0/transforms/88ef39771fc783288f8a34ba125b4abc/transformed/profileinstaller-1.3.1/AndroidManifest.xml:47:25-85
+84            </intent-filter>
+85            <intent-filter>
+85-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/akashngowda/.gradle/caches/9.0.0/transforms/88ef39771fc783288f8a34ba125b4abc/transformed/profileinstaller-1.3.1/AndroidManifest.xml:49:13-51:29
+86                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+86-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/akashngowda/.gradle/caches/9.0.0/transforms/88ef39771fc783288f8a34ba125b4abc/transformed/profileinstaller-1.3.1/AndroidManifest.xml:50:17-95
+86-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/akashngowda/.gradle/caches/9.0.0/transforms/88ef39771fc783288f8a34ba125b4abc/transformed/profileinstaller-1.3.1/AndroidManifest.xml:50:25-92
+87            </intent-filter>
+88        </receiver>
+89    </application>
+90
+91</manifest>
